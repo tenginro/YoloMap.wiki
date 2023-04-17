@@ -1,5 +1,3 @@
-# User Stories
-
 ## Users
 
 ### Sign Up
@@ -37,3 +35,10 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+## Places
+
+### Create a place
+  * As an authenticated user, I can create a place using the create a place modal to add a place name, a description, and a cover picture.
+  * As an authenticated user, if I miss any input while creating a place, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown in the place detail page.
+  * As an authenticated user, when I successfully create a place, I want to see its details immediately.
