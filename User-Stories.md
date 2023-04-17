@@ -39,7 +39,7 @@
 ## Places
 
 ### Create a place
-  * As an authenticated user, I can create a place using the create a place modal to add a place name, a description, a category, and a cover picture.
+  * As an authenticated user, I can create a place using the create a place page to add a place name, a description, a category, and a cover picture.
   * As an authenticated user, if I miss any input while creating a place, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown on the place detail page.
   * As an authenticated user, when I successfully create a place, I want to see its details immediately.
 
@@ -59,7 +59,7 @@
 ## Products
 
 ### Create a product
-  * As an authenticated user, I can create a product using the create a product modal to add a product name, a price, a description, and a cover picture.
+  * As an authenticated user, I can create a product using the create a product page to add a product name, a price, a description, and a cover picture.
   * As an authenticated user, if I miss any input while creating a product, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown on the product detail page.
   * As an authenticated user, when I successfully create a product, I want to see its details immediately.
 
