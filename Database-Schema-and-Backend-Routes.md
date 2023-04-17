@@ -1,3 +1,7 @@
+# Database Schema (for first 2 CRUD)
+![Screenshot 2023-04-17 at 17 27 26](https://user-images.githubusercontent.com/108156588/232614723-3342460d-9e82-41b6-9984-4fd20e0a7d0d.png)
+
+
 # Backend Routes
 
 ## Users
