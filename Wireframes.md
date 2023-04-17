@@ -19,7 +19,7 @@
 <img width="469" alt="Screenshot 2023-04-17 at 18 44 12" src="https://user-images.githubusercontent.com/108156588/232626210-6495dd55-1d22-469d-8ba0-16532489c94d.png">
 
 ## Profile page
-
+<img width="898" alt="Screenshot 2023-04-17 at 19 23 33" src="https://user-images.githubusercontent.com/108156588/232631611-169f719a-d0dc-48b1-b79e-2f569a8cb790.png">
 
 ## Place detail page
 <img width="764" alt="Screenshot 2023-04-17 at 19 07 07" src="https://user-images.githubusercontent.com/108156588/232629086-88520bf0-9a6f-4713-8135-6ad3fba8262d.png">
