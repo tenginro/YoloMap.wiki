@@ -11,3 +11,13 @@
 
 * Login/Sign Up Form
   * Background Color: white
+
+## Sign-up modal
+
+## Login modal
+
+## Profile page
+
+## Place detail page
+
+## Product detail page
