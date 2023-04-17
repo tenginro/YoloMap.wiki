@@ -1,4 +1,4 @@
-YoloMap is a website for users to add places (restaurants/hotels) where they want to go and add products from the places that they want. 
+YoloMap is a website for users to plan their Yolo life. They can add places (restaurants/hotels) where they want to go and add products from the places that they want within their budgets. 
 
 1. Business places
      * Authenticate users can create, read, edit, and delete places.
