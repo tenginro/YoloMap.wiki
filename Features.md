@@ -9,7 +9,7 @@ YoloMap is a website for users to plan their Yolo life. They can add places (res
      * All users can read all products in any place.
 
 3. Map
-     * Authenticate users can view the location of a place on the map.
+     * All users can view the location of a place on the map.
 
 4. Cart
      * Authenticate users can add and delete products from the cart.
