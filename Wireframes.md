@@ -15,6 +15,7 @@
 ## Sign-up modal
 
 ## Login modal
+<img width="469" alt="Screenshot 2023-04-17 at 18 44 12" src="https://user-images.githubusercontent.com/108156588/232626210-6495dd55-1d22-469d-8ba0-16532489c94d.png">
 
 ## Profile page
 
