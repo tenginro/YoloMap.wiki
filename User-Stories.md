@@ -31,7 +31,7 @@
 
 ### Log Out
 
-* As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
+* As an authenticated user, I want to log out via an easy-to-find log-out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
@@ -39,6 +39,38 @@
 ## Places
 
 ### Create a place
-  * As an authenticated user, I can create a place using the create a place modal to add a place name, a description, and a cover picture.
-  * As an authenticated user, if I miss any input while creating a place, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown in the place detail page.
+  * As an authenticated user, I can create a place using the create a place modal to add a place name, a description, a category, and a cover picture.
+  * As an authenticated user, if I miss any input while creating a place, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown on the place detail page.
   * As an authenticated user, when I successfully create a place, I want to see its details immediately.
+
+### Manage user places
+  * As an authenticated user, I want to be able to view the places I created on my profile page.
+  * As an authenticated user, I want to be able to update a place I created on my profile page.
+  * As an authenticated user, I want to be able to delete a place I created on my profile page.
+
+### Feature: Update a place
+  * As an authenticated user, I want to update a place I created with an updated name, an updated category, an updated description, and an updated cover picture.
+
+### Feature: Delete a place
+  * As an authenticated user, I want to delete a place I created.
+  * As an authenticated user, I want to be prompted to confirm deleting a place before it happens.
+
+
+## Products
+
+### Create a product
+  * As an authenticated user, I can create a product using the create a product modal to add a product name, a price, a description, and a cover picture.
+  * As an authenticated user, if I miss any input while creating a product, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown on the product detail page.
+  * As an authenticated user, when I successfully create a product, I want to see its details immediately.
+
+### Manage user products
+  * As an authenticated user, I want to be able to view the products I created on my profile page.
+  * As an authenticated user, I want to be able to update a product I created on my profile page.
+  * As an authenticated user, I want to be able to delete a product I created on my profile page.
+
+### Feature: Update a product
+  * As an authenticated user, I want to update a product I created with an updated name, an updated price, an updated description, and an updated cover picture.
+
+### Feature: Delete a product
+  * As an authenticated user, I want to delete a product I created.
+  * As an authenticated user, I want to be prompted to confirm deleting a product before it happens.
