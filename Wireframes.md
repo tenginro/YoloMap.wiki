@@ -20,6 +20,8 @@
 
 ## Profile page
 
+
 ## Place detail page
+<img width="764" alt="Screenshot 2023-04-17 at 19 07 07" src="https://user-images.githubusercontent.com/108156588/232629086-88520bf0-9a6f-4713-8135-6ad3fba8262d.png">
 
 ## Product detail page
