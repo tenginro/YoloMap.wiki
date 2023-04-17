@@ -39,7 +39,7 @@
 ## Places
 
 ### Create a place
-  * As an authenticated user, I can create a place using the create a place page to add a place name, a description, a category, and a cover picture.
+  * As an authenticated user, I can create a place using the create a place page to add name, address, city, country, lat, lng, description, category, cover picture.
   * As an authenticated user, if I miss any input while creating a place, I want useful error messages (a.k.a. validation). If the image URL is not valid, a default image will be shown on the place detail page.
   * As an authenticated user, when I successfully create a place, I want to see its details immediately.
 
@@ -49,7 +49,7 @@
   * As an authenticated user, I want to be able to delete a place I created on my profile page.
 
 ### Feature: Update a place
-  * As an authenticated user, I want to update a place I created with an updated name, an updated category, an updated description, and an updated cover picture.
+  * As an authenticated user, I want to update a place I created with updated name, address, city, country, lat, lng, description, category, cover picture.
 
 ### Feature: Delete a place
   * As an authenticated user, I want to delete a place I created.
