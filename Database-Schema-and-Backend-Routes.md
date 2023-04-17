@@ -1,5 +1,6 @@
 # Database Schema (for first 2 CRUD)
-![Screenshot 2023-04-17 at 17 53 45](https://user-images.githubusercontent.com/108156588/232619229-a71248f7-85ab-4253-ad42-5e17455986d1.png)
+
+![Screenshot 2023-04-17 at 18 17 52](https://user-images.githubusercontent.com/108156588/232622695-375dca01-c67a-4d52-bfc3-b86a1dc05786.png)
 
 
 
