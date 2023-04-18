@@ -26,7 +26,7 @@
 ### DELETE /api/auth/
 * Logs out a user
 
-## Business Place
+## Places
 
 ### GET /api/places/
 * Returns the information for all places
