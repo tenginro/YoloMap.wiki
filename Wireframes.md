@@ -21,6 +21,10 @@
 ## Profile page
 <img width="898" alt="Screenshot 2023-04-17 at 19 23 33" src="https://user-images.githubusercontent.com/108156588/232631611-169f719a-d0dc-48b1-b79e-2f569a8cb790.png">
 
+## Home page when log in
+<img width="987" alt="Screenshot 2023-04-17 at 20 05 52" src="https://user-images.githubusercontent.com/108156588/232636226-299c051b-0945-4320-b4ce-6ef6deb60814.png">
+
+
 ## Place detail page
 <img width="764" alt="Screenshot 2023-04-17 at 19 07 07" src="https://user-images.githubusercontent.com/108156588/232629086-88520bf0-9a6f-4713-8135-6ad3fba8262d.png">
 
