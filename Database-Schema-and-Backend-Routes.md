@@ -1,5 +1,5 @@
 # Database Schema
-![Screenshot 2023-04-18 at 12 06 45](https://user-images.githubusercontent.com/108156588/232837198-7837883f-23a0-4a17-bff4-cc8462a116ab.png)
+![Screenshot 2023-04-18 at 12 19 24](https://user-images.githubusercontent.com/108156588/232840798-f11a6686-8fd9-4696-87a9-2ac0a61e79a8.png)
 
 
 # Backend Routes
