@@ -9,7 +9,7 @@
 ### GET /api/users/
 * Returns the information for all users
 
-### GET /api/users/:id
+### GET /api/users/<int:id>
 * Returns the information for one user
 
 ## Sessions
@@ -31,13 +31,13 @@
 ### GET /api/places/
 * Returns the information for all places
 
-### POST /api/places/
+### POST /api/places/new
 * Creates a new business
 
-### GET /api/places/:id
+### GET /api/places/<int:id>/edit
 * Returns the information for one place
 
-### DELETE /api/places/:id
+### DELETE /api/places/<int:id>
 * Deletes a places
 
 ## Products
@@ -48,8 +48,8 @@
 ### POST /api/products/
 * Creates a new product
 
-### GET /api/products/:id
+### GET /api/products/<int:id>
 * Returns the information for one product
 
-### DELETE /api/products/:id
+### DELETE /api/products/<int:id>
 * Deletes a product
