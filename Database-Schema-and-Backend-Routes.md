@@ -34,8 +34,8 @@
 ### POST /api/places/new
 * Creates a new business
 
-### GET /api/places/<int:id>/edit
-* Returns the information for one place
+### PATCH /api/places/<int:id>/edit
+* Updates the information for one place
 
 ### DELETE /api/places/<int:id>
 * Deletes a places
@@ -45,11 +45,11 @@
 ### GET /api/products/
 * Returns the information for all products
 
-### POST /api/products/
+### POST /api/products/new
 * Creates a new product
 
-### GET /api/products/<int:id>
-* Returns the information for one product
+### PATCH /api/products/<int:id>/edit
+* Updates the information for one product
 
 ### DELETE /api/products/<int:id>
 * Deletes a product
