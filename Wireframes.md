@@ -13,7 +13,8 @@
   * Background Color: white
 
 ## Sign-up modal
-<img width="530" alt="Screenshot 2023-04-17 at 18 49 42" src="https://user-images.githubusercontent.com/108156588/232626948-18cbe416-aa85-4fc4-b851-348cbf76ce4d.png">
+<img width="587" alt="Screenshot 2023-04-27 at 11 33 08" src="https://user-images.githubusercontent.com/108156588/234912513-a77a57e4-2279-4e80-9562-936370d77076.png">
+
 
 ## Login modal
 <img width="469" alt="Screenshot 2023-04-17 at 18 44 12" src="https://user-images.githubusercontent.com/108156588/232626210-6495dd55-1d22-469d-8ba0-16532489c94d.png">
