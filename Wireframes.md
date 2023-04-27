@@ -17,17 +17,17 @@
 
 
 ## Login modal
-<img width="469" alt="Screenshot 2023-04-17 at 18 44 12" src="https://user-images.githubusercontent.com/108156588/232626210-6495dd55-1d22-469d-8ba0-16532489c94d.png">
+<img width="588" alt="Screenshot 2023-04-27 at 11 33 49" src="https://user-images.githubusercontent.com/108156588/234913141-edc7423d-c471-456f-970c-9b86ddc3e04a.png">
+
 
 ## Profile page
-<img width="898" alt="Screenshot 2023-04-17 at 19 23 33" src="https://user-images.githubusercontent.com/108156588/232631611-169f719a-d0dc-48b1-b79e-2f569a8cb790.png">
+<img width="937" alt="Screenshot 2023-04-27 at 11 35 33" src="https://user-images.githubusercontent.com/108156588/234913269-16c613a2-78be-4d77-a9a3-d7fdda914013.png">
+
 
 ## Home page when log in
 <img width="987" alt="Screenshot 2023-04-17 at 20 05 52" src="https://user-images.githubusercontent.com/108156588/232636226-299c051b-0945-4320-b4ce-6ef6deb60814.png">
 
 
 ## Place detail page
-<img width="764" alt="Screenshot 2023-04-17 at 19 07 07" src="https://user-images.githubusercontent.com/108156588/232629086-88520bf0-9a6f-4713-8135-6ad3fba8262d.png">
+<img width="912" alt="Screenshot 2023-04-27 at 11 38 56" src="https://user-images.githubusercontent.com/108156588/234914063-b17e0f78-7b59-4656-8562-c73c18fb713e.png">
 
-## Product detail page
-<img width="947" alt="Screenshot 2023-04-17 at 19 25 42" src="https://user-images.githubusercontent.com/108156588/232631845-1911b876-ff36-45b2-916a-014ccc684814.png">
